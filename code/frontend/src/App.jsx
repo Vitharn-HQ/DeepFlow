@@ -64,7 +64,7 @@ function App() {
         animate={{ opacity: 1, y: 0 }}
         className="max-w-7xl mx-auto"
       >
-        <header className="flex items-center justify-between mb-8">
+        <header className="flex flex-wrap gap-4 items-center justify-between mb-8">
           <div className="flex items-center gap-3">
             <div className="p-3 rounded-xl bg-gradient-to-br from-orange-500 to-red-600">
               <Package className="w-8 h-8 text-white" />
@@ -76,8 +76,7 @@ function App() {
               <p className="text-gray-400 text-sm">Real-time Warehouse Traffic Optimizer</p>
             </div>
           </div>
-          <div className="flex gap-2">
-            {['dashboard', 'vehicles', 'alerts'].map(tab => (
+          <div className="flex flex-wrap gap-2 min-w-0">{['dashboard', 'vehicles', 'alerts'].map(tab => (
               <motion.button
                 key={tab}
                 whileHover={{ scale: 1.05 }}
@@ -222,7 +221,7 @@ function App() {
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: i * 0.1 }}
-                    className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between"
+                    className="p-4 rounded-xl bg-white/5 border border-white/10 flex flex-wrap gap-2 items-center justify-between"
                   >
                     <div className="flex items-center gap-4">
                       <div className={`p-2 rounded-lg ${

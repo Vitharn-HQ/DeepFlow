@@ -41,3 +41,7 @@ No production authentication, privacy/security review, real integrations, live h
 ### Supplemental runtime check
 
 Existing isolated dependency directory supplied networkx 3.2 (manifest pins 3.2.1). With it on PYTHONPATH, Python module import and isolated TestClient `GET /` and `GET /health` both returned 200. No external calls; exact pinned runtime remains unverified.
+
+### Supplemental Chromium UI smoke
+
+Verified local automatic-JSX esbuild bundle and Tailwind CSS in Chromium through Playwright with all network requests blocked, 390×844 viewport. Fixed narrow-screen overflow via scoped responsive layouts and wrapping; no new clipping or hidden content. Rendered demo notice and content, zero unhandled page errors, no horizontal document overflow, no out-of-viewport offending elements, zero blocked network requests. This is an initial render smoke test, not exhaustive interaction, device or production validation.
