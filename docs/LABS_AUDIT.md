@@ -37,3 +37,7 @@ Use sample data only. Do not submit credentials, private data or real transactio
 ## Limitations and next work
 
 No production authentication, privacy/security review, real integrations, live hardware, real benchmark, accessibility audit, sustained load test, compliance review, or user acceptance has been established. Original conceptual architecture/marketing and performance figures are not evidence of a working production product. Do not rely on this app for operational, clinical, financial, legal or safety-critical decisions. Existing APIs use mock state; avoid public exposure. 
+
+### Supplemental runtime check
+
+Existing isolated dependency directory supplied networkx 3.2 (manifest pins 3.2.1). With it on PYTHONPATH, Python module import and isolated TestClient `GET /` and `GET /health` both returned 200. No external calls; exact pinned runtime remains unverified.
